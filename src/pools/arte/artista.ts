@@ -1,0 +1,15 @@
+export default [
+  "Giotto", "Cimabue", "Duccio di Buoninsegna", "Masaccio", "Beato Angelico",
+  "Piero della Francesca", "Sandro Botticelli", "Andrea Mantegna",
+  "Leonardo da Vinci", "Michelangelo Buonarroti", "Raffaello Sanzio",
+  "Tiziano Vecellio", "Tintoretto", "Veronese", "Caravaggio", "Bernini",
+  "Borromini", "Velázquez", "El Greco", "Rubens", "Van Dyck", "Rembrandt",
+  "Vermeer", "Goya", "David", "Ingres", "Delacroix", "Turner",
+  "Constable", "Courbet", "Manet", "Monet", "Renoir", "Degas", "Cézanne",
+  "Van Gogh", "Gauguin", "Seurat", "Toulouse-Lautrec", "Klimt", "Munch",
+  "Matisse", "Picasso", "Braque", "Modigliani", "Boccioni", "Balla",
+  "Chagall", "Kandinsky", "Mondrian", "Klee", "Mirò", "Dalí",
+  "Magritte", "Hopper", "Pollock", "Rothko", "de Kooning", "Bacon",
+  "Warhol", "Lichtenstein", "Basquiat", "Banksy", "Frida Kahlo",
+  "Diego Rivera", "Yayoi Kusama", "Jeff Koons",
+] as const;

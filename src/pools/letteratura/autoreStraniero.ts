@@ -1,0 +1,15 @@
+export default [
+  "Omero", "Sofocle", "Euripide", "Virgilio", "Ovidio", "Cicerone",
+  "William Shakespeare", "Miguel de Cervantes", "Molière", "Voltaire",
+  "Johann Wolfgang von Goethe", "Friedrich Schiller", "Jane Austen",
+  "Mary Shelley", "Charles Dickens", "Victor Hugo", "Honoré de Balzac",
+  "Gustave Flaubert", "Émile Zola", "Lev Tolstoj", "Fëdor Dostoevskij",
+  "Anton Čechov", "Oscar Wilde", "Mark Twain", "Edgar Allan Poe",
+  "Herman Melville", "Henry James", "Marcel Proust", "James Joyce",
+  "Virginia Woolf", "Franz Kafka", "Thomas Mann", "Ernest Hemingway",
+  "F. Scott Fitzgerald", "William Faulkner", "George Orwell",
+  "Aldous Huxley", "Albert Camus", "Jean-Paul Sartre", "Simone de Beauvoir",
+  "Jorge Luis Borges", "Gabriel García Márquez", "Pablo Neruda",
+  "Octavio Paz", "Toni Morrison", "Haruki Murakami", "Salman Rushdie",
+  "J.R.R. Tolkien", "C.S. Lewis", "Stephen King", "Margaret Atwood",
+] as const;

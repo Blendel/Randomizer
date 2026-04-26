@@ -1,0 +1,17 @@
+export default [
+  "Divina Commedia", "Decameron", "Canzoniere", "Orlando Furioso",
+  "Gerusalemme Liberata", "I Promessi Sposi", "I Malavoglia", "Pinocchio",
+  "Il fu Mattia Pascal", "Sei personaggi in cerca d'autore", "La coscienza di Zeno",
+  "Se questo è un uomo", "Il nome della rosa", "Il Gattopardo",
+  "Le città invisibili", "L'amica geniale", "Ulisse", "Iliade", "Odissea",
+  "Eneide", "Don Chisciotte", "Amleto", "Romeo e Giulietta", "Macbeth",
+  "Faust", "Orgoglio e pregiudizio", "Frankenstein", "David Copperfield",
+  "I miserabili", "Madame Bovary", "Guerra e pace", "Anna Karenina",
+  "Delitto e castigo", "I fratelli Karamazov", "Moby Dick",
+  "Le avventure di Huckleberry Finn", "Il ritratto di Dorian Gray",
+  "Alla ricerca del tempo perduto", "Ulysses", "La metamorfosi",
+  "La montagna incantata", "Il vecchio e il mare", "Il grande Gatsby",
+  "1984", "Il mondo nuovo", "Lo straniero", "Cent'anni di solitudine",
+  "Il Signore degli Anelli", "Le cronache di Narnia",
+  "Il racconto dell'ancella",
+] as const;

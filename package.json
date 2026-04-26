@@ -1,0 +1,29 @@
+{
+  "name": "randomizer",
+  "version": "0.1.0",
+  "description": "Modulo TypeScript per generare valori casuali da pool definiti in file di costanti, accessibili per path.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test:build": "tsc -p tsconfig.test.json",
+    "test": "npm run test:build && node --test \"dist-tests/tests/**/*.test.js\"",
+    "dev": "node --import tsx examples/demo.ts",
+    "clean": "node -e \"import('fs/promises').then(fs => Promise.all(['dist','dist-tests'].map(d => fs.rm(d,{recursive:true,force:true}))))\""
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0"
+  }
+}

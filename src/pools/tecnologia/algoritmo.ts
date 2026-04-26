@@ -1,0 +1,15 @@
+export default [
+  "bubble sort", "insertion sort", "selection sort", "merge sort",
+  "quick sort", "heap sort", "radix sort", "counting sort", "bucket sort",
+  "Tim sort", "shell sort", "binary search", "linear search",
+  "interpolation search", "BFS", "DFS", "Dijkstra", "Bellman-Ford",
+  "Floyd-Warshall", "A*", "minimum spanning tree", "Kruskal", "Prim",
+  "Bron-Kerbosch", "topological sort", "Knuth-Morris-Pratt",
+  "Boyer-Moore", "Rabin-Karp", "Aho-Corasick", "FFT", "DFT",
+  "convoluzione", "regressione lineare", "regressione logistica",
+  "k-means", "DBSCAN", "PCA", "SVD", "k-nearest neighbors",
+  "decision tree", "random forest", "gradient boosting", "SVM",
+  "Naïve Bayes", "rete neurale", "CNN", "RNN", "LSTM", "Transformer",
+  "GAN", "diffusion model", "Q-learning", "Monte Carlo Tree Search",
+  "RSA", "SHA-256", "AES", "Diffie-Hellman", "ECDSA",
+] as const;
